@@ -1,0 +1,231 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Login | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Secure Login 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="index.html" 
+       class="back"> 
+ 
+        ← Home 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= LOGIN ================= --> 
+ 
+<main class="form-page"> 
+ 
+ 
+    <div class="form-card login-card"> 
+ 
+ 
+        <span class="badge"> 
+            SECURE ACCESS 
+        </span> 
+ 
+ 
+        <h1> 
+            Welcome Back 
+        </h1> 
+ 
+ 
+        <p class="muted"> 
+ 
+            Sign in to your Medicare account. 
+ 
+        </p> 
+ 
+ 
+ 
+        <!-- ================= USER TYPE ================= --> 
+ 
+        <label> 
+ 
+            Account Type 
+ 
+            <select id="loginRole"> 
+ 
+                <option value=""> 
+                    Select account type 
+                </option> 
+ 
+                <option value="patient"> 
+                    Patient 
+                </option> 
+ 
+                <option value="doctor"> 
+                    Doctor 
+                </option> 
+ 
+                <option value="receptionist"> 
+                    Receptionist 
+                </option> 
+ 
+                <option value="admin"> 
+                    Administrator 
+                </option> 
+ 
+            </select> 
+ 
+        </label> 
+ 
+ 
+ 
+        <br> 
+ 
+ 
+ 
+        <!-- ================= ID ================= --> 
+ 
+        <label> 
+ 
+            Medicare ID / Staff ID 
+ 
+            <input 
+                type="text" 
+                id="loginID" 
+                placeholder="MED-000125"> 
+ 
+        </label> 
+ 
+ 
+ 
+        <br> 
+ 
+ 
+ 
+        <!-- ================= PASSWORD ================= --> 
+ 
+        <label> 
+ 
+            Password 
+ 
+            <input 
+                type="password" 
+                id="loginPassword" 
+                placeholder="Enter password"> 
+ 
+        </label> 
+ 
+ 
+ 
+        <br> 
+ 
+ 
+ 
+        <!-- ================= PIN ================= --> 
+ 
+        <label> 
+ 
+            PIN 
+ 
+            <input 
+                type="password" 
+                id="loginPIN" 
+                inputmode="numeric" 
+                maxlength="4" 
+                placeholder="••••"> 
+ 
+        </label> 
+ 
+ 
+ 
+        <br> 
+ 
+ 
+ 
+        <!-- ================= LOGIN BUTTON ================= --> 
+ 
+        <button 
+            class="btn primary full-btn" 
+            onclick="medicareLogin()"> 
+ 
+            Login 
+ 
+        </button> 
+ 
+ 
+ 
+        <!-- ================= RESULT ================= --> 
+ 
+        <div 
+            id="loginResult" 
+            class="result hidden"> 
+ 
+        </div> 
+ 
+ 
+ 
+        <!-- ================= REGISTER ================= --> 
+ 
+        <p class="login-register"> 
+ 
+            Don't have a Medicare account? 
+ 
+            <a href="register.html"> 
+                Register a patient 
+            </a> 
+ 
+        </p> 
+ 
+ 
+ 
+        <!-- ================= SECURITY ================= --> 
+ 
+        <div class="notice"> 
+ 
+                     Never share your Medicare PIN or 
+            password with another person. 
+ 
+        </div> 
+ 
+ 
+    </div> 
+ 
+</main> 
+ 
+ 
+ 
+<!-- ================= FOOTER ================= --> 
+<footer> 
+<p> 
+Medicare Front-smart record keeping
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

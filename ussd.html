@@ -1,0 +1,282 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Medicare USSD</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                USSD Access 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="patient.html" 
+       class="back"> 
+ 
+        ← Patient Portal 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= USSD PAGE ================= --> 
+ 
+<main class="ussd-page"> 
+ 
+ 
+    <div class="ussd-intro"> 
+ 
+        <span class="badge"> 
+            MOBILE ACCESS 
+        </span> 
+ 
+ 
+        <h1> 
+            Medicare USSD 
+        </h1> 
+ 
+ 
+        <p class="muted"> 
+ 
+            Access basic Medicare services 
+            without a smartphone or internet connection. 
+ 
+        </p> 
+ 
+ 
+        <p> 
+ 
+            <strong> 
+                Dial: *XXX# 
+            </strong> 
+ 
+        </p> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= PHONE ================= --> 
+ 
+    <div class="phone"> 
+ 
+ 
+        <div class="phone-top"> 
+ 
+            <span> 
+                Medicare 
+            </span> 
+ 
+            <span> 
+                12:45 
+            </span> 
+ 
+        </div> 
+ 
+ 
+ 
+        <div class="phone-screen"> 
+ 
+ 
+            <h3 id="ussdTitle"> 
+                Medicare 
+            </h3> 
+ 
+ 
+            <p id="ussdText"> 
+ 
+                Welcome to Medicare 
+ 
+                <br><br> 
+ 
+                Enter your Medicare PIN 
+                to continue. 
+ 
+            </p> 
+ 
+ 
+            <input 
+                type="text" 
+                id="ussdInput" 
+                inputmode="numeric" 
+                placeholder="Enter PIN" 
+                maxlength="4"> 
+ 
+ 
+            <button 
+                class="btn primary" 
+                onclick="ussdNext()"> 
+ 
+                Send 
+ 
+            </button> 
+ 
+ 
+        </div> 
+ 
+ 
+ 
+        <div class="phone-buttons"> 
+ 
+            <span>●</span> 
+ 
+            <span>○</span> 
+ 
+            <span>●</span> 
+ 
+        </div> 
+ 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= SERVICES ================= --> 
+ 
+    <section class="panel ussd-services"> 
+ 
+        <h2> 
+            Available USSD Services 
+        </h2> 
+ 
+ 
+        <div class="dashboard-grid"> 
+ 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    1. My Profile 
+                </h3> 
+ 
+                <p class="muted"> 
+                    View basic account information. 
+                </p> 
+ 
+            </div> 
+ 
+ 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    2. Appointments 
+                </h3> 
+ 
+                <p class="muted"> 
+                    View appointment information. 
+                </p> 
+ 
+            </div> 
+ 
+ 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    3. Patient ID 
+                </h3> 
+ 
+                <p class="muted"> 
+                    Retrieve your Medicare ID. 
+                </p> 
+ 
+            </div> 
+ 
+ 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    4. Help 
+                </h3> 
+ 
+                <p class="muted"> 
+                    Get information about Medicare. 
+                </p> 
+ 
+            </div> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= WHY USSD ================= --> 
+ 
+    <section class="panel"> 
+ 
+ 
+        <h2> 
+            Why USSD? 
+        </h2> 
+ 
+ 
+        <p> 
+ 
+            Medicare provides a USSD option so that 
+            patients who do not have smartphones, 
+            mobile data or reliable internet access 
+            can still interact with basic services. 
+ 
+        </p> 
+ 
+ 
+        <div class="notice"> 
+ 
+                    <strong>Important:</strong> 
+ 
+            The USSD channel should not expose a 
+            patient's complete medical history. 
+            Sensitive information should remain 
+            protected through appropriate 
+            authentication and access controls. 
+ 
+        </div> 
+ 
+ 
+    </section> 
+ 
+ 
+</main> 
+ 
+ 
+ 
+<!-- ================= FOOTER ================= --> 
+ 
+<footer> 
+<p> 
+Medicare Front-smart recording keeping
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

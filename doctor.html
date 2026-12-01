@@ -1,0 +1,391 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Doctor Portal | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Doctor Portal 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="index.html" 
+       class="back"> 
+ 
+        ← Home 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= DOCTOR DASHBOARD ================= --> 
+ 
+<main class="dashboard"> 
+ 
+ 
+    <!-- ================= HEADER ================= --> 
+ 
+    <div class="dash-head"> 
+ 
+ 
+        <div> 
+ 
+            <span class="badge"> 
+                AUTHORIZED STAFF 
+            </span> 
+ 
+            <h1> 
+                Doctor Portal 
+            </h1> 
+ 
+            <p class="muted"> 
+ 
+                Search for a patient and access their 
+                medical history after identity confirmation. 
+ 
+            </p> 
+ 
+        </div> 
+ 
+ 
+ 
+        <div class="staff-card"> 
+ 
+            <small> 
+                Logged in as 
+            </small> 
+ 
+            <strong> 
+                Dr. Demo 
+            </strong> 
+ 
+        </div> 
+ 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= SECURITY NOTICE ================= --> 
+ 
+    <div class="notice"> 
+ 
+                 <strong>Authorized access only.</strong> 
+ 
+        Patient information must only be accessed 
+        for legitimate healthcare purposes. 
+ 
+        Access activity should be recorded in the 
+        system audit log. 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= PATIENT SEARCH ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Find Patient 
+        </h2> 
+ 
+ 
+        <p class="muted"> 
+ 
+            Enter the patient's Medicare ID or 
+            registered phone number. 
+ 
+        </p> 
+ 
+ 
+        <div class="search-row"> 
+ 
+            <input 
+                type="text" 
+                id="patientSearch" 
+                placeholder="Example: MED-000125"> 
+ 
+ 
+            <button 
+                class="btn primary" 
+                onclick="findPatient()"> 
+ 
+                Find Patient 
+ 
+            </button> 
+ 
+        </div> 
+ 
+ 
+        <!-- SEARCH RESULT --> 
+ 
+        <div 
+            id="patientFound" 
+            class="result hidden"> 
+ 
+        </div> 
+ 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= DOCTOR ACTIONS ================= --> 
+ 
+    <div class="dashboard-grid"> 
+ 
+ 
+        <!-- CONSULTATION --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Current Consultation 
+            </h2> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Patient: 
+                </strong> 
+ 
+                Not selected 
+ 
+            </p> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Status: 
+                </strong> 
+ 
+                Waiting for patient verification 
+ 
+            </p> 
+ 
+ 
+            <button 
+                class="btn secondary" 
+                onclick="showDemo('Select and verify a patient before starting a consultation.')"> 
+ 
+                Start Consultation 
+ 
+            </button> 
+ 
+        </section> 
+ 
+ 
+ 
+        <!-- DOCTOR PROFILE --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Doctor Account 
+            </h2> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Name: 
+                </strong> 
+ 
+                Dr. Demo 
+ 
+            </p> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Role: 
+                </strong> 
+ 
+                Doctor 
+ 
+            </p> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Facility: 
+                </strong> 
+ 
+                City Clinic 
+ 
+            </p> 
+ 
+ 
+            <p> 
+ 
+                <strong> 
+                    Account: 
+                </strong> 
+ 
+                Verified ✓ 
+ 
+            </p> 
+ 
+        </section> 
+ 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= ACCESS RULES ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Patient Record Access Rules 
+        </h2> 
+ 
+ 
+        <div class="timeline"> 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    01 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Identify the patient 
+                    </strong> 
+ 
+                    <p class="muted"> 
+ 
+                        Use the patient's Medicare ID 
+                        or registered phone number. 
+ 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    02 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Confirm identity 
+                    </strong> 
+ 
+                    <p class="muted"> 
+ 
+                        Confirm that the patient is the 
+                        correct person before opening 
+                        their record. 
+ 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    03 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Access authorized information 
+                    </strong> 
+ 
+                    <p class="muted"> 
+ 
+                        The doctor can review relevant 
+                        medical history for the consultation. 
+ 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    04 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Record the consultation 
+                    </strong> 
+ 
+                    <p class="muted"> 
+ 
+                        New diagnoses, prescriptions, 
+                        treatments and notes can be added. 
+ 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+</div> 
+</section> 
+</main> 
+<!-- ================= FOOTER ================= --> 
+<footer> 
+<p> 
+Medicare Front-smart record keeping 
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

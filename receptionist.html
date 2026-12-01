@@ -1,0 +1,521 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Receptionist Portal | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Receptionist Portal 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="index.html" 
+       class="back"> 
+ 
+        ← Home 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= DASHBOARD ================= --> 
+ 
+<main class="dashboard"> 
+ 
+ 
+    <!-- ================= HEADER ================= --> 
+ 
+    <div class="dash-head"> 
+ 
+        <div> 
+ 
+            <span class="badge"> 
+                RECEPTION DESK 
+            </span> 
+ 
+            <h1> 
+                Receptionist Portal 
+            </h1> 
+ 
+            <p class="muted"> 
+ 
+                Register patients, verify basic 
+                information and manage reception tasks. 
+ 
+            </p> 
+ 
+        </div> 
+ 
+ 
+        <div class="staff-card"> 
+ 
+            <small> 
+                Logged in as 
+            </small> 
+ 
+            <strong> 
+                Receptionist Demo 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= SECURITY ================= --> 
+ 
+    <div class="notice"> 
+ 
+                 <strong>Staff Access:</strong> 
+ 
+        Reception staff can manage registration 
+        information but should not access a patient's 
+        private medical history unless their role 
+        specifically permits it. 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= STATISTICS ================= --> 
+ 
+    <div class="stats"> 
+ 
+        <div> 
+ 
+            <small> 
+                Today's Registrations 
+            </small> 
+ 
+            <strong> 
+                18 
+            </strong> 
+ 
+        </div> 
+ 
+ 
+        <div> 
+ 
+            <small> 
+                Returning Patients 
+            </small> 
+ 
+            <strong> 
+                12 
+            </strong> 
+ 
+        </div> 
+ 
+ 
+        <div> 
+ 
+            <small> 
+                Pending Verification 
+            </small> 
+ 
+            <strong> 
+                3 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= MAIN ACTIONS ================= --> 
+ 
+    <div class="dashboard-grid"> 
+ 
+ 
+        <!-- REGISTER --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                New Patient 
+            </h2> 
+ 
+            <p class="muted"> 
+ 
+                Register a patient who does not 
+                already have a Medicare account. 
+ 
+            </p> 
+ 
+            <br> 
+ 
+            <a href="register.html" 
+               class="btn primary"> 
+ 
+                Register Patient 
+ 
+            </a> 
+ 
+        </section> 
+ 
+ 
+ 
+        <!-- SEARCH --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Find Existing Patient 
+            </h2> 
+ 
+            <p class="muted"> 
+ 
+                Search using the patient's Medicare ID 
+                or registered phone number. 
+ 
+            </p> 
+ 
+ 
+            <div class="search-row"> 
+ 
+                <input 
+                    type="text" 
+                    id="receptionSearch" 
+                    placeholder="MED-000125"> 
+ 
+ 
+                <button 
+                    class="btn primary" 
+                    onclick="receptionSearch()"> 
+ 
+                    Search 
+ 
+                </button> 
+ 
+            </div> 
+ 
+ 
+            <div 
+                id="receptionResult" 
+                class="result hidden"> 
+ 
+            </div> 
+ 
+        </section> 
+ 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= PATIENT QUEUE ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Today's Patient Queue 
+        </h2> 
+ 
+ 
+        <div class="timeline"> 
+ 
+ 
+            <!-- PATIENT 1 --> 
+ 
+            <article> 
+ 
+                <span> 
+                    08:00 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        MED-000125 
+                    </strong> 
+ 
+                    <p> 
+                        Judith Ngulube 
+                    </p> 
+ 
+                    <p class="muted"> 
+                        General Consultation 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Waiting 
+                </span> 
+ 
+            </article> 
+ 
+ 
+ 
+            <!-- PATIENT 2 --> 
+ 
+            <article> 
+ 
+                <span> 
+                    08:20 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        MED-000128 
+                    </strong> 
+ 
+                    <p> 
+                        Patient Demo 
+                    </p> 
+ 
+                    <p class="muted"> 
+                        Follow-up 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Registered 
+                </span> 
+ 
+            </article> 
+ 
+ 
+ 
+            <!-- PATIENT 3 --> 
+ 
+            <article> 
+ 
+                <span> 
+                    09:00 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        MED-000129 
+                    </strong> 
+ 
+                    <p> 
+                        Patient Demo 
+                    </p> 
+ 
+                    <p class="muted"> 
+                        General Consultation 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Waiting 
+                </span> 
+ 
+            </article> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= REGISTRATION CHECKLIST ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Registration Checklist 
+        </h2> 
+ 
+ 
+        <div class="timeline"> 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    01 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Confirm identity 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Check the patient's identification 
+                        information. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    02 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Check existing account 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Search Medicare before creating 
+                        a duplicate patient account. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    03 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Record basic information 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Enter the required registration 
+                        details. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    04 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Patient creates credentials 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        The patient privately creates 
+                        their PIN and password. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    05 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Provide Medicare ID 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        The system provides the patient's 
+                        unique Medicare ID. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= IMPORTANT RULE ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Receptionist Access 
+        </h2> 
+ 
+ 
+        <p> 
+ 
+            The receptionist's role is mainly to 
+            register and manage administrative 
+            information. 
+ 
+        </p> 
+ 
+ 
+        <br> 
+ 
+ 
+        <div class="notice"> 
+ 
+                <strong>Important:</strong> 
+ 
+            Reception staff should not automatically 
+            have access to the patient's complete 
+            medical history. Access should depend on 
+            their assigned role and permissions. 
+ 
+</div> 
+</section> 
+</main> 
+<!-- ================= FOOTER ================= --> 
+<footer> 
+<p> 
+Medicare Front-smart record keeping 
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

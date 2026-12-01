@@ -1,0 +1,309 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Patient Registration | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Patient Registration 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="index.html" 
+       class="back"> 
+ 
+        ← Home 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= REGISTRATION ================= --> 
+ 
+<main class="form-page"> 
+ 
+ 
+    <div class="form-card"> 
+ 
+ 
+        <span class="badge"> 
+            RECEPTION DESK 
+        </span> 
+ 
+ 
+        <h1> 
+            Register a Patient 
+        </h1> 
+ 
+ 
+        <p class="muted"> 
+ 
+            The receptionist records the patient's 
+            basic information. The patient creates 
+            their own private PIN and password. 
+ 
+        </p> 
+ 
+ 
+ 
+        <!-- ================= FORM ================= --> 
+ 
+        <form onsubmit="registerPatient(event)"> 
+ 
+ 
+            <div class="form-grid"> 
+ 
+ 
+                <!-- FULL NAME --> 
+ 
+                <label> 
+ 
+                    Full Name 
+ 
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        placeholder="Enter full name" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- NRC --> 
+ 
+                <label> 
+ 
+                    NRC Number 
+ 
+                    <input 
+                        type="text" 
+                        id="nrc" 
+                        placeholder="e.g. 123456/78/1" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- DATE OF BIRTH --> 
+ 
+                <label> 
+ 
+                    Date of Birth 
+ 
+                    <input 
+                        type="date" 
+                        id="dob" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- PHONE --> 
+ 
+                <label> 
+ 
+                    Phone Number 
+ 
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        placeholder="097XXXXXXX" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- GENDER --> 
+ 
+                <label> 
+ 
+                    Gender 
+ 
+                    <select required> 
+ 
+                        <option value=""> 
+                            Select gender 
+                        </option> 
+ 
+                        <option value="female"> 
+                            Female 
+                        </option> 
+ 
+                        <option value="male"> 
+                            Male 
+                        </option> 
+ 
+                        <option value="other"> 
+                            Other 
+                        </option> 
+ 
+                    </select> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- EMERGENCY CONTACT --> 
+ 
+                <label> 
+ 
+                    Emergency Contact 
+ 
+                    <input 
+                        type="text" 
+                        placeholder="Name and phone number" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- ADDRESS --> 
+ 
+                <label class="full"> 
+ 
+                    Address 
+ 
+                    <input 
+                        type="text" 
+                        placeholder="Residential address" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+            </div> 
+ 
+ 
+ 
+            <!-- ================= ACCOUNT SECURITY ================= --> 
+ 
+            <h2 class="form-section-title"> 
+ 
+                Patient Account Security 
+ 
+            </h2> 
+ 
+ 
+            <p class="muted"> 
+ 
+                The patient creates these credentials. 
+                The receptionist should not see or store 
+                the patient's PIN or password. 
+ 
+            </p> 
+ 
+ 
+            <div class="form-grid"> 
+ 
+ 
+                <!-- PIN --> 
+ 
+                <label> 
+ 
+                    Create 4-Digit PIN 
+ 
+                    <input 
+                        type="password" 
+                        id="pin" 
+                        inputmode="numeric" 
+                        maxlength="4" 
+                        minlength="4" 
+                        placeholder="••••" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+ 
+                <!-- PASSWORD --> 
+ 
+                <label> 
+ 
+                    Create Password 
+ 
+                    <input 
+                        type="password" 
+                        id="password" 
+                        minlength="6" 
+                        placeholder="Enter password" 
+                        required> 
+ 
+                </label> 
+ 
+ 
+            </div> 
+ 
+ 
+ 
+            <!-- SECURITY NOTICE --> 
+ 
+            <div class="notice"> 
+ 
+                🔒 <strong>Privacy Notice:</strong> 
+ 
+                The patient's PIN and password are private. 
+                They should never be given to the receptionist 
+                or another person. 
+ 
+            </div> 
+ 
+ 
+ 
+            <!-- REGISTER BUTTON --> 
+ 
+            <button 
+                type="submit" 
+                class="btn primary full-btn"> 
+ 
+                Complete Registration 
+ 
+            </button> 
+ 
+ 
+        </form> 
+ 
+ 
+ 
+        <!-- ================= RESULT ================= --> 
+ 
+        <div 
+id="registrationResult" 
+class="result hidden"> 
+</div> 
+</div> 
+</main> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

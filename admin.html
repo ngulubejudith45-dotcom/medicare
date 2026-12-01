@@ -1,0 +1,597 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Admin Portal | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Administration 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="index.html" 
+       class="back"> 
+ 
+        ← Home 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= MAIN ================= --> 
+ 
+<main class="dashboard"> 
+ 
+ 
+    <!-- ================= HEADER ================= --> 
+ 
+    <div class="dash-head"> 
+ 
+        <div> 
+ 
+            <span class="badge"> 
+                SYSTEM ADMINISTRATION 
+            </span> 
+ 
+            <h1> 
+                Admin Dashboard 
+            </h1> 
+ 
+            <p class="muted"> 
+ 
+                Manage staff accounts, roles and 
+                system activity. 
+ 
+            </p> 
+ 
+        </div> 
+ 
+ 
+        <div class="staff-card"> 
+ 
+            <small> 
+                Logged in as 
+            </small> 
+ 
+            <strong> 
+                System Administrator 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= SECURITY NOTICE ================= --> 
+ 
+    <div class="notice"> 
+ 
+                 <strong>Administrator Access:</strong> 
+ 
+        Administrative accounts should have strong 
+        authentication and should only be given to 
+        authorized personnel. 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= STATISTICS ================= --> 
+ 
+    <div class="stats"> 
+ 
+        <div> 
+ 
+            <small> 
+                Staff Accounts 
+            </small> 
+ 
+            <strong> 
+                24 
+            </strong> 
+ 
+        </div> 
+ 
+ 
+        <div> 
+ 
+            <small> 
+                Active Accounts 
+            </small> 
+ 
+            <strong> 
+                21 
+            </strong> 
+ 
+        </div> 
+ 
+ 
+        <div> 
+ 
+            <small> 
+                Pending Requests 
+            </small> 
+ 
+            <strong> 
+                3 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= STAFF MANAGEMENT ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Staff Accounts 
+        </h2> 
+ 
+ 
+        <div class="timeline"> 
+ 
+ 
+            <!-- DOCTOR --> 
+ 
+            <article> 
+ 
+                <span> 
+                    DR 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Dr. Demo 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Doctor • City Clinic 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Active 
+                </span> 
+ 
+            </article> 
+ 
+ 
+ 
+            <!-- RECEPTIONIST --> 
+ 
+            <article> 
+ 
+                <span> 
+                    RS 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Receptionist Demo 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Receptionist • City Clinic 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Active 
+                </span> 
+ 
+            </article> 
+ 
+ 
+ 
+            <!-- DOCTOR 2 --> 
+ 
+            <article> 
+ 
+                <span> 
+                    DR 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Dr. Example 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Doctor • Central Hospital 
+                    </p> 
+ 
+                </div> 
+ 
+                <span class="tag"> 
+                    Pending 
+                </span> 
+ 
+            </article> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= CREATE STAFF ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Create Staff Account 
+        </h2> 
+ 
+ 
+        <p class="muted"> 
+ 
+            Add an authorized healthcare or 
+            administrative staff member. 
+ 
+        </p> 
+ 
+ 
+        <br> 
+ 
+ 
+        <div class="form-grid"> 
+ 
+ 
+            <label> 
+ 
+                Full Name 
+ 
+                <input 
+                    type="text" 
+                    id="staffName" 
+                    placeholder="Enter staff name"> 
+ 
+            </label> 
+ 
+ 
+ 
+            <label> 
+ 
+                Staff ID 
+ 
+                <input 
+                    type="text" 
+                    id="staffID" 
+                    placeholder="STAFF-001"> 
+ 
+            </label> 
+ 
+ 
+ 
+            <label> 
+ 
+                Role 
+ 
+                <select id="staffRole"> 
+ 
+                    <option value=""> 
+                        Select role 
+                    </option> 
+ 
+                    <option> 
+                        Doctor 
+                    </option> 
+ 
+                    <option> 
+                        Receptionist 
+                    </option> 
+ 
+                    <option> 
+                        Administrator 
+                    </option> 
+ 
+                </select> 
+ 
+            </label> 
+ 
+ 
+ 
+            <label> 
+ 
+                Facility 
+ 
+                <input 
+                    type="text" 
+                    placeholder="Hospital / Clinic"> 
+ 
+            </label> 
+ 
+ 
+        </div> 
+ 
+ 
+        <br> 
+ 
+ 
+        <button 
+            class="btn primary" 
+            onclick="createStaff()"> 
+ 
+            Create Staff Account 
+ 
+        </button> 
+ 
+ 
+        <div 
+            id="staffResult" 
+            class="result hidden"> 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= ROLE PERMISSIONS ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Role Permissions 
+        </h2> 
+ 
+ 
+        <div class="dashboard-grid"> 
+ 
+ 
+            <!-- DOCTOR --> 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    Doctor 
+                </h3> 
+ 
+                <p> 
+                    ✓ Find authorized patients 
+                </p> 
+ 
+                <p> 
+                    ✓ View relevant medical history 
+                </p> 
+ 
+                <p> 
+                    ✓ Add consultation records 
+                </p> 
+ 
+                <p> 
+                    ✓ Record treatment information 
+                </p> 
+ 
+            </div> 
+ 
+ 
+ 
+            <!-- RECEPTIONIST --> 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    Receptionist 
+                </h3> 
+ 
+                <p> 
+                    ✓ Register patients 
+                </p> 
+ 
+                <p> 
+                    ✓ Update administrative information 
+                </p> 
+ 
+                <p> 
+                    ✓ Manage patient queue 
+                </p> 
+ 
+                <p> 
+                    ✕ No automatic access to full medical history 
+                </p> 
+ 
+            </div> 
+ 
+ 
+ 
+            <!-- ADMIN --> 
+ 
+            <div class="panel"> 
+ 
+                <h3> 
+                    Administrator 
+                </h3> 
+ 
+                <p> 
+                    ✓ Manage staff accounts 
+                </p> 
+ 
+                <p> 
+                    ✓ Manage roles 
+                </p> 
+ 
+                <p> 
+                    ✓ Review system activity 
+                </p> 
+ 
+                <p> 
+                    ✓ Manage facilities 
+                </p> 
+ 
+            </div> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= AUDIT LOG ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Recent System Activity 
+        </h2> 
+ 
+ 
+        <div class="timeline"> 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    08:32 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Doctor accessed patient record 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Patient: MED-000125 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    08:20 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        New patient registered 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Patient ID: MED-000129 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    08:05 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Staff account created 
+                    </strong> 
+ 
+                    <p class="muted"> 
+                        Role: Doctor 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= SYSTEM SETTINGS ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            System Settings 
+        </h2> 
+ 
+ 
+        <button 
+            class="btn secondary" 
+            onclick="showDemo('Facility management is a front-end demonstration.')"> 
+ 
+            Manage Facilities 
+ 
+        </button> 
+ 
+ 
+        <button 
+            class="btn secondary" 
+            onclick="showDemo('Security settings are a front-end demonstration.')"> 
+ 
+            Security Settings 
+ 
+        </button> 
+ 
+ 
+        <button 
+            class="btn secondary" 
+            onclick="showDemo('Audit log export is a front-end demonstration.')"> 
+ 
+            Export Audit Log 
+ 
+        </button> 
+ 
+    </section> 
+ 
+</main> 
+<!-- ================= FOOTER ================= --> 
+<footer> 
+<p> 
+Medicare Front-smart record keeping
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

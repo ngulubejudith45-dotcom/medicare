@@ -1,0 +1,340 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Medical Record | Medicare</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+ 
+<body> 
+ 
+<header class="topbar"> 
+ 
+    <a href="index.html" class="brand"> 
+        <span class="logo">M</span> 
+ 
+        <div> 
+            <strong>Medicare</strong> 
+            <small>Medical Record</small> 
+        </div> 
+    </a> 
+ 
+    <a href="doctor.html" class="back"> 
+        ← Back to Doctor Portal 
+    </a> 
+ 
+</header> 
+ 
+ 
+<main class="dashboard"> 
+ 
+    <!-- PATIENT INFO --> 
+ 
+    <div class="dash-head"> 
+ 
+        <div> 
+ 
+            <span class="badge"> 
+                AUTHORIZED RECORD 
+            </span> 
+ 
+            <h1> 
+                Judith Ngulube 
+            </h1> 
+ 
+            <p class="muted"> 
+                Medicare ID: MED-000125 
+            </p> 
+ 
+        </div> 
+ 
+ 
+        <div class="id-card"> 
+ 
+            <small> 
+                Record Status 
+            </small> 
+ 
+            <strong> 
+                Active ✓ 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- SECURITY NOTICE --> 
+ 
+    <div class="notice"> 
+ 
+                 This medical information is protected. 
+        Only authorized healthcare workers should 
+        access these records. 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- SUMMARY --> 
+ 
+    <div class="stats"> 
+ 
+        <div> 
+            <small>Total Visits</small> 
+            <strong>4</strong> 
+        </div> 
+ 
+        <div> 
+            <small>Allergies</small> 
+            <strong>2</strong> 
+        </div> 
+ 
+        <div> 
+            <small>Prescriptions</small> 
+            <strong>6</strong> 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- RECORDS --> 
+ 
+    <div class="dashboard-grid"> 
+ 
+ 
+        <!-- BASIC INFO --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Patient Information 
+            </h2> 
+ 
+            <p><strong>Name:</strong> Judith Ngulube</p> 
+ 
+            <p><strong>Gender:</strong> Female</p> 
+ 
+            <p><strong>Date of Birth:</strong> 15 Jan 2008</p> 
+ 
+            <p><strong>Phone:</strong> 097 XXX XXXX</p> 
+ 
+            <p><strong>Emergency Contact:</strong> Parent</p> 
+ 
+        </section> 
+ 
+ 
+ 
+        <!-- ALLERGIES --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Allergies 
+            </h2> 
+ 
+            <p> 
+                    Penicillin 
+            </p> 
+ 
+            <p> 
+                    Peanuts 
+            </p> 
+ 
+        </section> 
+ 
+ 
+ 
+        <!-- CURRENT MEDICATION --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Current Medication 
+            </h2> 
+ 
+            <p> 
+                Paracetamol 
+            </p> 
+ 
+            <p> 
+                Vitamin Supplements 
+            </p> 
+ 
+        </section> 
+ 
+ 
+ 
+        <!-- EMERGENCY --> 
+ 
+        <section class="panel"> 
+ 
+            <h2> 
+                Emergency Information 
+            </h2> 
+ 
+            <p> 
+                Blood Group: O+ 
+            </p> 
+ 
+            <p> 
+                Chronic Conditions: None 
+            </p> 
+ 
+        </section> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- MEDICAL HISTORY --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Medical History 
+        </h2> 
+ 
+        <div class="timeline"> 
+ 
+            <article> 
+ 
+                <span> 
+                    18 Aug 2026 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        General Consultation 
+                    </strong> 
+ 
+                    <p> 
+                        Fever and headache. 
+                    </p> 
+ 
+                    <p class="muted"> 
+                        Prescription: Paracetamol 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    04 Jun 2026 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        Follow-up Visit 
+                    </strong> 
+ 
+                    <p> 
+                        Patient recovering well. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+ 
+ 
+            <article> 
+ 
+                <span> 
+                    20 Mar 2026 
+                </span> 
+ 
+                <div> 
+ 
+                    <strong> 
+                        General Consultation 
+                    </strong> 
+ 
+                    <p> 
+                        Routine check-up. 
+                    </p> 
+ 
+                </div> 
+ 
+            </article> 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- NEW CONSULTATION --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Add Consultation 
+        </h2> 
+ 
+        <p class="muted"> 
+            This is a front-end demonstration. 
+        </p> 
+ 
+        <div class="form-grid"> 
+ 
+            <label class="full"> 
+ 
+                Diagnosis 
+ 
+                <input 
+                    type="text" 
+                    placeholder="Enter diagnosis"> 
+ 
+            </label> 
+ 
+ 
+            <label class="full"> 
+ 
+                Prescription 
+ 
+                <input 
+                    type="text" 
+                    placeholder="Enter medication"> 
+ 
+            </label> 
+ 
+        </div> 
+ 
+        <br> 
+ 
+        <button 
+            class="btn primary" 
+            onclick="showDemo('Consultation saved in demo mode.')"> 
+ 
+            Save Consultation 
+ 
+        </button> 
+ 
+    </section> 
+ 
+</main> 
+ 
+ 
+ 
+<footer> 
+ 
+    <p> 
+        Medicare Front-smart record keeping
+    </p> 
+ 
+</footer> 
+ 
+<script src="medicare.js"></script> 
+</body> 
+</html> 

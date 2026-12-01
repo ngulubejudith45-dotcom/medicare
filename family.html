@@ -1,0 +1,391 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> 
+<title>Family Members | Medicare</title> 
+<link rel="stylesheet" 
+href="style.css"> 
+</head> 
+<body> 
+<!-- ================= HEADER ================= --> 
+<header class="topbar"> 
+<a href="index.html" 
+       class="brand"> 
+ 
+        <span class="logo"> 
+            M 
+        </span> 
+ 
+        <div> 
+ 
+            <strong> 
+                Medicare 
+            </strong> 
+ 
+            <small> 
+                Family Management 
+            </small> 
+ 
+        </div> 
+ 
+    </a> 
+ 
+ 
+    <a href="patient.html" 
+       class="back"> 
+ 
+        ← Patient Portal 
+ 
+    </a> 
+ 
+</header> 
+ 
+ 
+ 
+<!-- ================= MAIN ================= --> 
+ 
+<main class="dashboard"> 
+ 
+ 
+    <!-- ================= PAGE HEADER ================= --> 
+ 
+    <div class="dash-head"> 
+ 
+        <div> 
+ 
+            <span class="badge"> 
+                FAMILY MANAGEMENT 
+            </span> 
+ 
+            <h1> 
+                My Family Members 
+            </h1> 
+ 
+            <p class="muted"> 
+ 
+                Manage children and dependents 
+                registered under your account. 
+ 
+            </p> 
+ 
+        </div> 
+ 
+ 
+        <div class="id-card"> 
+ 
+            <small> 
+                Guardian Account 
+            </small> 
+ 
+            <strong> 
+                MED-000125 
+            </strong> 
+ 
+        </div> 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= NOTICE ================= --> 
+ 
+    <div class="notice"> 
+ 
+                             <strong>Guardian Access:</strong> 
+ 
+        A parent or authorized guardian may manage 
+        eligible dependents from their account. 
+ 
+        The dependent's medical information remains 
+        protected. 
+ 
+    </div> 
+ 
+ 
+ 
+    <!-- ================= FAMILY MEMBERS ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Registered Dependents 
+        </h2> 
+ 
+ 
+        <!-- DEPENDENT 1 --> 
+ 
+        <div class="dependent"> 
+ 
+            <div> 
+ 
+                <strong> 
+                    Brian Ngulube 
+                </strong> 
+ 
+                <br> 
+ 
+                <span> 
+                    Son 
+                </span> 
+ 
+            </div> 
+ 
+ 
+            <div> 
+ 
+                <strong> 
+                    MED-000126 
+                </strong> 
+ 
+                <br> 
+ 
+                <span> 
+                    Age: 12 
+                </span> 
+ 
+            </div> 
+ 
+ 
+            <button 
+                class="btn secondary" 
+                onclick="showDemo('Opening Brian\\'s dependent profile in demo mode.')"> 
+ 
+                View 
+ 
+            </button> 
+ 
+        </div> 
+ 
+ 
+ 
+        <!-- DEPENDENT 2 --> 
+ 
+        <div class="dependent"> 
+ 
+            <div> 
+ 
+                <strong> 
+                    Mary Ngulube 
+                </strong> 
+ 
+                <br> 
+ 
+                <span> 
+                    Daughter 
+                </span> 
+ 
+            </div> 
+ 
+ 
+            <div> 
+ 
+                <strong> 
+                    MED-000127 
+                </strong> 
+ 
+                <br> 
+ 
+                <span> 
+                    Age: 15 
+                </span> 
+ 
+            </div> 
+ 
+ 
+            <button 
+                class="btn secondary" 
+                onclick="showDemo('Opening Mary\\'s dependent profile in demo mode.')"> 
+ 
+                View 
+ 
+            </button> 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= ADD DEPENDENT ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Register a Family Member 
+        </h2> 
+ 
+ 
+        <p class="muted"> 
+ 
+            Add a child or dependent who does not 
+            yet have an independent Medicare account. 
+ 
+        </p> 
+ 
+ 
+        <br> 
+ 
+ 
+        <div class="form-grid"> 
+ 
+ 
+            <!-- NAME --> 
+ 
+            <label> 
+ 
+                Full Name 
+ 
+                <input 
+                    type="text" 
+                    id="dependentName" 
+                    placeholder="Enter full name"> 
+ 
+            </label> 
+ 
+ 
+ 
+            <!-- RELATIONSHIP --> 
+ 
+            <label> 
+ 
+                Relationship 
+ 
+                <select id="relationship"> 
+ 
+                    <option value=""> 
+                        Select relationship 
+                    </option> 
+ 
+                    <option> 
+                        Son 
+                    </option> 
+ 
+                    <option> 
+                        Daughter 
+                    </option> 
+ 
+                    <option> 
+                        Brother 
+                    </option> 
+ 
+                    <option> 
+                        Sister 
+                    </option> 
+ 
+                    <option> 
+                        Other dependent 
+                    </option> 
+ 
+                </select> 
+ 
+            </label> 
+ 
+ 
+ 
+            <!-- DATE OF BIRTH --> 
+ 
+            <label> 
+ 
+                Date of Birth 
+ 
+                <input 
+                    type="date" 
+                    id="dependentDOB"> 
+ 
+            </label> 
+ 
+ 
+ 
+            <!-- NRC --> 
+ 
+            <label> 
+ 
+                NRC / Birth Record 
+ 
+                <input 
+                    type="text" 
+                    placeholder="Identification number"> 
+ 
+            </label> 
+ 
+ 
+        </div> 
+ 
+ 
+        <br> 
+ 
+ 
+        <button 
+            class="btn primary" 
+            onclick="addDependent()"> 
+ 
+            Add Family Member 
+ 
+        </button> 
+ 
+ 
+        <!-- RESULT --> 
+ 
+        <div 
+            id="dependentResult" 
+            class="result hidden"> 
+ 
+        </div> 
+ 
+    </section> 
+ 
+ 
+ 
+    <!-- ================= AGE TRANSITION ================= --> 
+ 
+    <section class="panel"> 
+ 
+        <h2> 
+            Independent Account Transition 
+        </h2> 
+ 
+ 
+        <p> 
+ 
+            When a dependent reaches the age at which 
+            they can manage their own account, Medicare 
+            can begin the process of transferring account 
+            control to them. 
+ 
+        </p> 
+ 
+ 
+        <br> 
+ 
+ 
+        <div class="notice"> 
+ 
+                  <strong>Example:</strong> 
+ 
+            When Brian reaches adulthood, he can verify 
+            his identity and create his own phone number 
+            login and private credentials. 
+ 
+        </div> 
+ 
+ 
+        <button 
+            class="btn secondary" 
+            onclick="showDemo('Account transition is a front-end demonstration.')"> 
+ 
+            View Transition Process 
+</button> 
+</section> 
+</main> 
+<!-- ================= FOOTER ================= --> 
+<footer> 
+<p> 
+Medicare Front-smart record keeping 
+</p> 
+</footer> 
+<!-- JAVASCRIPT --> 
+<script src="medicare.js"></script> 
+</body> 
+</html> 
